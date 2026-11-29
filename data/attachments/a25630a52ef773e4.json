@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 3840,
+    "booking": {
+      "firstname": "Andy",
+      "lastname": "Raynor",
+      "totalprice": 438,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-07-11",
+        "checkout": "2027-12-22"
+      },
+      "additionalneeds": "Extra Bed"
+    }
+  }
+}
