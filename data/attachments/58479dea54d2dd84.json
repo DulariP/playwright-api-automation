@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Lucinda",
+    "lastname": "Cronin",
+    "totalprice": 929,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-12-10",
+      "checkout": "2027-09-30"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}

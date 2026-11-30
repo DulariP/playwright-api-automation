@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 3761,
+    "booking": {
+      "firstname": "Stuart",
+      "lastname": "Howell",
+      "totalprice": 571,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-11-06",
+        "checkout": "2028-06-04"
+      },
+      "additionalneeds": "Dinner"
+    }
+  }
+}

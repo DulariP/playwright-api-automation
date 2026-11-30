@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Ross",
+    "lastname": "Kuvalis",
+    "totalprice": 990,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-08-28",
+      "checkout": "2028-03-31"
+    },
+    "additionalneeds": "Lunch"
+  }
+}
