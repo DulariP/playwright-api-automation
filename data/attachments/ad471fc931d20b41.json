@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://restful-booker.herokuapp.com/booking/1",
+  "body": {
+    "firstname": "Myrtice",
+    "lastname": "Mohr",
+    "totalprice": 747,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-10-29",
+      "checkout": "2028-03-30"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}

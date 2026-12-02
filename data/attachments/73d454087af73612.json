@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Darnell",
+    "lastname": "Murazik",
+    "totalprice": 360,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-10-13",
+      "checkout": "2028-08-08"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
