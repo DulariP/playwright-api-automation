@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Lavon",
+    "lastname": "Blanda",
+    "totalprice": 293,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-08-01",
+      "checkout": "2028-04-14"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}

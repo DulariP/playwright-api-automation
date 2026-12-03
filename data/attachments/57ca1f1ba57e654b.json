@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 2509,
+    "booking": {
+      "firstname": "Lorenzo",
+      "lastname": "Stark",
+      "totalprice": 225,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2026-12-24",
+        "checkout": "2027-06-06"
+      },
+      "additionalneeds": "Extra Bed"
+    }
+  }
+}
