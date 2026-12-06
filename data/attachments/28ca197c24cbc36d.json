@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 3138,
+    "booking": {
+      "firstname": "Kevin",
+      "lastname": "Witting",
+      "totalprice": 706,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-06-01",
+        "checkout": "2027-11-11"
+      },
+      "additionalneeds": "Lunch"
+    }
+  }
+}

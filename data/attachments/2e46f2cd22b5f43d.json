@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Jarod",
+    "lastname": "Botsford",
+    "totalprice": 501,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-09-26",
+      "checkout": "2028-06-21"
+    },
+    "additionalneeds": "Dinner"
+  }
+}
