@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "April",
+    "lastname": "Nicolas",
+    "totalprice": 789,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-06-12",
+      "checkout": "2028-04-07"
+    },
+    "additionalneeds": "Dinner"
+  }
+}

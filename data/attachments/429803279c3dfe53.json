@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://restful-booker.herokuapp.com/booking/2189",
+  "body": {
+    "firstname": "Yadira",
+    "lastname": "Stamm",
+    "totalprice": 813,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-02-24",
+      "checkout": "2027-09-03"
+    },
+    "additionalneeds": "Lunch"
+  }
+}
