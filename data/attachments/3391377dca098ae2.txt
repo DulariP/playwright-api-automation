@@ -1,0 +1,162 @@
+Request Payload validation passed
+
+========== API REQUEST ==========
+Method : POST
+URL    : https://restful-booker.herokuapp.com/booking
+Body:
+{
+  firstname: 'Sophia',
+  lastname: 'Pacocha',
+  totalprice: 306,
+  depositpaid: true,
+  bookingdates: { checkin: '2027-09-13', checkout: '2027-09-28' },
+  additionalneeds: 'Breakfast'
+}
+=================================
+
+Response Payload validation passed
+
+========== API RESPONSE ==========
+Status : 200
+Body:
+{
+  bookingid: 4480,
+  booking: {
+    firstname: 'Sophia',
+    lastname: 'Pacocha',
+    totalprice: 306,
+    depositpaid: true,
+    bookingdates: { checkin: '2027-09-13', checkout: '2027-09-28' },
+    additionalneeds: 'Breakfast'
+  }
+}
+==================================
+
+Created Booking ID: 4480
+🔑 Generating new authentication token
+Request Payload validation passed
+
+========== API REQUEST ==========
+Method : PUT
+URL    : https://restful-booker.herokuapp.com/booking/4480
+Body:
+{
+  firstname: 'Dallas',
+  lastname: 'Schmidt',
+  totalprice: 924,
+  depositpaid: false,
+  bookingdates: { checkin: '2027-04-27', checkout: '2027-12-05' },
+  additionalneeds: 'Breakfast'
+}
+=================================
+
+Response Payload validation passed
+
+========== API RESPONSE ==========
+Status : 200
+Body:
+{
+  firstname: 'Dallas',
+  lastname: 'Schmidt',
+  totalprice: 924,
+  depositpaid: false,
+  bookingdates: { checkin: '2027-04-27', checkout: '2027-12-05' },
+  additionalneeds: 'Breakfast'
+}
+==================================
+
+
+========== API REQUEST ==========
+Method : GET
+URL    : https://restful-booker.herokuapp.com/booking/4480
+=================================
+
+Response Payload validation passed
+
+========== API RESPONSE ==========
+Status : 200
+Body:
+{
+  firstname: 'Dallas',
+  lastname: 'Schmidt',
+  totalprice: 924,
+  depositpaid: false,
+  bookingdates: { checkin: '2027-04-27', checkout: '2027-12-05' },
+  additionalneeds: 'Breakfast'
+}
+==================================
+
+♻️ Using cached authentication token
+Request Payload validation passed
+
+========== API REQUEST ==========
+Method : PATCH
+URL    : https://restful-booker.herokuapp.com/booking/4480
+Body:
+{ firstname: 'Priscilla', lastname: 'Crist' }
+=================================
+
+Response Payload validation passed
+
+========== API RESPONSE ==========
+Status : 200
+Body:
+{
+  firstname: 'Priscilla',
+  lastname: 'Crist',
+  totalprice: 924,
+  depositpaid: false,
+  bookingdates: { checkin: '2027-04-27', checkout: '2027-12-05' },
+  additionalneeds: 'Breakfast'
+}
+==================================
+
+
+========== API REQUEST ==========
+Method : GET
+URL    : https://restful-booker.herokuapp.com/booking/4480
+=================================
+
+Response Payload validation passed
+
+========== API RESPONSE ==========
+Status : 200
+Body:
+{
+  firstname: 'Priscilla',
+  lastname: 'Crist',
+  totalprice: 924,
+  depositpaid: false,
+  bookingdates: { checkin: '2027-04-27', checkout: '2027-12-05' },
+  additionalneeds: 'Breakfast'
+}
+==================================
+
+♻️ Using cached authentication token
+
+========== API REQUEST ==========
+Method : DELETE
+URL    : https://restful-booker.herokuapp.com/booking/4480
+=================================
+
+Response Payload validation passed
+
+========== API RESPONSE ==========
+Status : 201
+Body:
+'Created'
+==================================
+
+
+========== API REQUEST ==========
+Method : GET
+URL    : https://restful-booker.herokuapp.com/booking/4480
+=================================
+
+
+========== API RESPONSE ==========
+Status : 404
+Body:
+'Not Found'
+==================================
+

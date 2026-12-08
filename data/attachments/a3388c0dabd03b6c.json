@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 4480,
+    "booking": {
+      "firstname": "Sophia",
+      "lastname": "Pacocha",
+      "totalprice": 306,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-09-13",
+        "checkout": "2027-09-28"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  }
+}

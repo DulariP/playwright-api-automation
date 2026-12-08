@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Priscilla",
+    "lastname": "Crist",
+    "totalprice": 924,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-04-27",
+      "checkout": "2027-12-05"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
