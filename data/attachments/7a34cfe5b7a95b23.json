@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "body": {
+    "firstname": "Aylin",
+    "lastname": "Reinger-Harber",
+    "totalprice": 756,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-08-08",
+      "checkout": "2027-10-26"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}

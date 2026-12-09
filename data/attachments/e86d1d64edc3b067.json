@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 1883,
+    "booking": {
+      "firstname": "Aylin",
+      "lastname": "Reinger-Harber",
+      "totalprice": 756,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-08-08",
+        "checkout": "2027-10-26"
+      },
+      "additionalneeds": "Extra Bed"
+    }
+  }
+}

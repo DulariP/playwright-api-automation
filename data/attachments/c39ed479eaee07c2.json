@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 1986,
+    "booking": {
+      "firstname": "Frida",
+      "lastname": "Pagac",
+      "totalprice": 219,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2026-12-12",
+        "checkout": "2026-12-30"
+      },
+      "additionalneeds": "Extra Bed"
+    }
+  }
+}

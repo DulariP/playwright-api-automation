@@ -1,0 +1,23 @@
+Request Payload validation passed
+
+========== API REQUEST ==========
+Method : PUT
+URL    : https://restful-booker.herokuapp.com/booking/1
+Body:
+{
+  firstname: 'Emilio',
+  lastname: 'Raynor',
+  totalprice: 853,
+  depositpaid: false,
+  bookingdates: { checkin: '2027-11-08', checkout: '2028-01-25' },
+  additionalneeds: 'Extra Bed'
+}
+=================================
+
+
+========== API RESPONSE ==========
+Status : 403
+Body:
+'Forbidden'
+==================================
+

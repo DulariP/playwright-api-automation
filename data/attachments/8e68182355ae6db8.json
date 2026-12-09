@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Savanna",
+    "lastname": "Dickens",
+    "totalprice": 369,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-04-28",
+      "checkout": "2027-08-23"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
