@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 17,
+    "booking": {
+      "firstname": "Enid",
+      "lastname": "Auer",
+      "totalprice": 685,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-03-20",
+        "checkout": "2028-03-14"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  }
+}

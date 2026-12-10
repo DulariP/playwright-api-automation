@@ -1,0 +1,8 @@
+{
+  "method": "PATCH",
+  "url": "https://restful-booker.herokuapp.com/booking/17",
+  "body": {
+    "firstname": "Shyann",
+    "lastname": "Gutkowski-Osinski"
+  }
+}
