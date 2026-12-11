@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 1789,
+    "booking": {
+      "firstname": "Maribel",
+      "lastname": "Ortiz",
+      "totalprice": 997,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-07-30",
+        "checkout": "2027-12-11"
+      },
+      "additionalneeds": "Dinner"
+    }
+  }
+}

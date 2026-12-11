@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://restful-booker.herokuapp.com/booking/1",
+  "body": {
+    "firstname": "Mable",
+    "lastname": "Jast-O'Conner",
+    "totalprice": 478,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-09-21",
+      "checkout": "2028-06-06"
+    },
+    "additionalneeds": "Lunch"
+  }
+}
