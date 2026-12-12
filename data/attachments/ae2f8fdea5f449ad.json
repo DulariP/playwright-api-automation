@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://restful-booker.herokuapp.com/booking/3378",
+  "body": {
+    "firstname": "Kaela",
+    "lastname": "Weber",
+    "totalprice": 831,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2026-12-20",
+      "checkout": "2027-07-17"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}

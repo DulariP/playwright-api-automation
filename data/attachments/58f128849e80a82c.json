@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://restful-booker.herokuapp.com/booking/3428",
+  "body": {
+    "firstname": "Ima",
+    "lastname": "Hills",
+    "totalprice": 698,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-07-03",
+      "checkout": "2028-03-31"
+    },
+    "additionalneeds": "Lunch"
+  }
+}

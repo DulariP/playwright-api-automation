@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 3378,
+    "booking": {
+      "firstname": "Orlando",
+      "lastname": "Carter",
+      "totalprice": 192,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-08-17",
+        "checkout": "2028-01-22"
+      },
+      "additionalneeds": "Extra Bed"
+    }
+  }
+}

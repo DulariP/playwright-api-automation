@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "body": {
+    "firstname": "Orlando",
+    "lastname": "Carter",
+    "totalprice": 192,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-08-17",
+      "checkout": "2028-01-22"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}
