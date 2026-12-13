@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Shaun",
+    "lastname": "Schinner",
+    "totalprice": 972,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-03-10",
+      "checkout": "2028-02-21"
+    },
+    "additionalneeds": "Lunch"
+  }
+}
