@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://restful-booker.herokuapp.com/booking/2872",
+  "body": {
+    "firstname": "Maurine",
+    "lastname": "Macejkovic",
+    "totalprice": 801,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-04-01",
+      "checkout": "2027-06-16"
+    },
+    "additionalneeds": "Dinner"
+  }
+}
