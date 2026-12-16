@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Keanu",
+    "lastname": "Keebler-Schoen",
+    "totalprice": 348,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-02-24",
+      "checkout": "2028-01-14"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Ralph",
+    "lastname": "O'Conner",
+    "totalprice": 498,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-04-02",
+      "checkout": "2027-09-25"
+    },
+    "additionalneeds": "Dinner"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "body": {
+    "firstname": "Hilma",
+    "lastname": "Runolfsson",
+    "totalprice": 777,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-10-31",
+      "checkout": "2028-07-06"
+    },
+    "additionalneeds": "Lunch"
+  }
+}
