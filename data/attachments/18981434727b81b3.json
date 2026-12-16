@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Joyce",
+    "lastname": "Turner",
+    "totalprice": 678,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-02-20",
+      "checkout": "2027-12-03"
+    },
+    "additionalneeds": "Dinner"
+  }
+}

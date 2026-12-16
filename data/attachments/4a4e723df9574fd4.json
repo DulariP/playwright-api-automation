@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 908,
+    "booking": {
+      "firstname": "Antonietta",
+      "lastname": "Willms-Zboncak",
+      "totalprice": 475,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-05-31",
+        "checkout": "2027-09-11"
+      },
+      "additionalneeds": "Extra Bed"
+    }
+  }
+}

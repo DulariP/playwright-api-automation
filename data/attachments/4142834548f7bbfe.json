@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Buck",
+    "lastname": "Schimmel",
+    "totalprice": 167,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-01-14",
+      "checkout": "2027-12-22"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}
