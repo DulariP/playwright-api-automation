@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "body": {
+    "firstname": "Jaden",
+    "lastname": "Barrows",
+    "totalprice": 103,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-06-16",
+      "checkout": "2028-01-22"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}
