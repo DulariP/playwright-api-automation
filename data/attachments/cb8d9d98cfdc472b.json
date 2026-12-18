@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Edna",
+    "lastname": "Frami",
+    "totalprice": 149,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-10-13",
+      "checkout": "2028-08-09"
+    },
+    "additionalneeds": "Lunch"
+  }
+}

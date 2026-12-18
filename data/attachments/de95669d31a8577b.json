@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 273,
+    "booking": {
+      "firstname": "Stuart",
+      "lastname": "Larson",
+      "totalprice": 642,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-09-02",
+        "checkout": "2027-09-18"
+      },
+      "additionalneeds": "Lunch"
+    }
+  }
+}

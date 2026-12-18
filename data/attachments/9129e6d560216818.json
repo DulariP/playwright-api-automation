@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://restful-booker.herokuapp.com/booking/273",
+  "body": {
+    "firstname": "Brandt",
+    "lastname": "Tremblay",
+    "totalprice": 214,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-03-19",
+      "checkout": "2027-12-04"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}
