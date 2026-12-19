@@ -1,0 +1,56 @@
+Request Payload validation passed
+
+========== API REQUEST ==========
+Method : POST
+URL    : https://restful-booker.herokuapp.com/booking
+Body:
+{
+  firstname: 'Eleonore',
+  lastname: 'McDermott',
+  totalprice: 693,
+  depositpaid: true,
+  bookingdates: { checkin: '2027-03-28', checkout: '2027-07-08' },
+  additionalneeds: 'Dinner'
+}
+=================================
+
+Response Payload validation passed
+
+========== API RESPONSE ==========
+Status : 200
+Body:
+{
+  bookingid: 2737,
+  booking: {
+    firstname: 'Eleonore',
+    lastname: 'McDermott',
+    totalprice: 693,
+    depositpaid: true,
+    bookingdates: { checkin: '2027-03-28', checkout: '2027-07-08' },
+    additionalneeds: 'Dinner'
+  }
+}
+==================================
+
+Created Booking ID: 2737
+
+========== API REQUEST ==========
+Method : GET
+URL    : https://restful-booker.herokuapp.com/booking/2737
+=================================
+
+Response Payload validation passed
+
+========== API RESPONSE ==========
+Status : 200
+Body:
+{
+  firstname: 'Eleonore',
+  lastname: 'McDermott',
+  totalprice: 693,
+  depositpaid: true,
+  bookingdates: { checkin: '2027-03-28', checkout: '2027-07-08' },
+  additionalneeds: 'Dinner'
+}
+==================================
+
