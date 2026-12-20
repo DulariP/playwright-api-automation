@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 4883,
+    "booking": {
+      "firstname": "Carmel",
+      "lastname": "Kuhn",
+      "totalprice": 888,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-03-11",
+        "checkout": "2027-05-05"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Alice",
+    "lastname": "Ruecker",
+    "totalprice": 161,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-04-30",
+      "checkout": "2028-03-26"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}
