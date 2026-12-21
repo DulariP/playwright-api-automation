@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Davin",
+    "lastname": "Hickle",
+    "totalprice": 460,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-09-22",
+      "checkout": "2027-10-11"
+    },
+    "additionalneeds": "Lunch"
+  }
+}

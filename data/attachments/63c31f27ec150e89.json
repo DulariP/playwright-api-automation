@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Enola",
+    "lastname": "Lesch",
+    "totalprice": 736,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-01-15",
+      "checkout": "2027-11-24"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
