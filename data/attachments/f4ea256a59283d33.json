@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 1719,
+    "booking": {
+      "firstname": "Rubie",
+      "lastname": "Kuhn",
+      "totalprice": 811,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-06-07",
+        "checkout": "2027-10-15"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  }
+}

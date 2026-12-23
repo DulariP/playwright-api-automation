@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Loyce",
+    "lastname": "Cremin",
+    "totalprice": 461,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-12-16",
+      "checkout": "2028-07-14"
+    },
+    "additionalneeds": "Lunch"
+  }
+}
