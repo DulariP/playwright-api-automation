@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 978,
+    "booking": {
+      "firstname": "Johnpaul",
+      "lastname": "Effertz",
+      "totalprice": 144,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-01-30",
+        "checkout": "2027-06-15"
+      },
+      "additionalneeds": "Lunch"
+    }
+  }
+}

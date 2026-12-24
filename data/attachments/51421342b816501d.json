@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Ethan",
+    "lastname": "Hackett",
+    "totalprice": 528,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-07-09",
+      "checkout": "2027-12-12"
+    },
+    "additionalneeds": "Lunch"
+  }
+}
