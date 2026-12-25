@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 4389,
+    "booking": {
+      "firstname": "Stone",
+      "lastname": "Walker",
+      "totalprice": 657,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-06-12",
+        "checkout": "2028-01-25"
+      },
+      "additionalneeds": "Dinner"
+    }
+  }
+}

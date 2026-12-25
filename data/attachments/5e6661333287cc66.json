@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 4390,
+    "booking": {
+      "firstname": "Samara",
+      "lastname": "Balistreri",
+      "totalprice": 607,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-04-26",
+        "checkout": "2027-12-15"
+      },
+      "additionalneeds": "Lunch"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 4380,
+    "booking": {
+      "firstname": "Emily",
+      "lastname": "Herzog",
+      "totalprice": 414,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-08-30",
+        "checkout": "2028-02-28"
+      },
+      "additionalneeds": "Dinner"
+    }
+  }
+}
