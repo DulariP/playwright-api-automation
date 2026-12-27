@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 3591,
+    "booking": {
+      "firstname": "Aimee",
+      "lastname": "Stamm",
+      "totalprice": 757,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-08-08",
+        "checkout": "2028-02-01"
+      },
+      "additionalneeds": "Lunch"
+    }
+  }
+}

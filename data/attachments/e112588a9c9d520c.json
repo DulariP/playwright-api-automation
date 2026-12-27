@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Milan",
+    "lastname": "Harvey",
+    "totalprice": 963,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-07-30",
+      "checkout": "2028-04-27"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}
