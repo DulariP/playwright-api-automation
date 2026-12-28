@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Shanon",
+    "lastname": "Homenick",
+    "totalprice": 295,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-04-06",
+      "checkout": "2027-07-16"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}

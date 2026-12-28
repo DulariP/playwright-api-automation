@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://restful-booker.herokuapp.com/booking",
+  "body": {
+    "firstname": "Nannie",
+    "lastname": "Nader",
+    "totalprice": 207,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-05-24",
+      "checkout": "2028-03-21"
+    },
+    "additionalneeds": "Lunch"
+  }
+}
