@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 9665,
+    "booking": {
+      "firstname": "Dulce",
+      "lastname": "Brown-Green",
+      "totalprice": 603,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-07-16",
+        "checkout": "2027-11-01"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  }
+}

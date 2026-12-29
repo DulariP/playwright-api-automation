@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Bailee",
+    "lastname": "Reilly",
+    "totalprice": 907,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-07-29",
+      "checkout": "2028-01-21"
+    },
+    "additionalneeds": "Lunch"
+  }
+}
