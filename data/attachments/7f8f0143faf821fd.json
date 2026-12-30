@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://restful-booker.herokuapp.com/booking/1",
+  "body": {
+    "firstname": "Consuelo",
+    "lastname": "Ankunding",
+    "totalprice": 769,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-06-14",
+      "checkout": "2027-09-14"
+    },
+    "additionalneeds": "Lunch"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 5303,
+    "booking": {
+      "firstname": "Harvey",
+      "lastname": "Homenick",
+      "totalprice": 666,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-06-08",
+        "checkout": "2027-11-22"
+      },
+      "additionalneeds": "Dinner"
+    }
+  }
+}

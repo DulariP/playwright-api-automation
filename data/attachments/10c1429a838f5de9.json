@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Luisa",
+    "lastname": "Kuphal",
+    "totalprice": 939,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-04-13",
+      "checkout": "2028-03-28"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}

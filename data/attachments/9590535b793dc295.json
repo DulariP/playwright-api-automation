@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 5363,
+    "booking": {
+      "firstname": "Felipa",
+      "lastname": "Yundt",
+      "totalprice": 556,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-11-26",
+        "checkout": "2028-10-15"
+      },
+      "additionalneeds": "Breakfast"
+    }
+  }
+}
