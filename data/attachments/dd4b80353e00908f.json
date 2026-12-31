@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 405,
+    "booking": {
+      "firstname": "Julien",
+      "lastname": "Franecki",
+      "totalprice": 563,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2027-03-06",
+        "checkout": "2027-10-29"
+      },
+      "additionalneeds": "Dinner"
+    }
+  }
+}

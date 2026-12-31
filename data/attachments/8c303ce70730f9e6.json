@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Nicola",
+    "lastname": "Halvorson",
+    "totalprice": 430,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-07-14",
+      "checkout": "2028-03-15"
+    },
+    "additionalneeds": "Lunch"
+  }
+}

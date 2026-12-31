@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Rhett",
+    "lastname": "Lowe",
+    "totalprice": 823,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-10-09",
+      "checkout": "2027-12-03"
+    },
+    "additionalneeds": "Extra Bed"
+  }
+}
