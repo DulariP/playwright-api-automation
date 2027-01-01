@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "body": {
+    "firstname": "Terrell",
+    "lastname": "Wolf",
+    "totalprice": 454,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2027-03-05",
+      "checkout": "2027-03-06"
+    },
+    "additionalneeds": "Dinner"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "body": {
+    "bookingid": 807,
+    "booking": {
+      "firstname": "Krystina",
+      "lastname": "Emmerich-Schowalter",
+      "totalprice": 262,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2027-03-25",
+        "checkout": "2027-12-14"
+      },
+      "additionalneeds": "Lunch"
+    }
+  }
+}
